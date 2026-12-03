@@ -21,10 +21,10 @@ I build full-stack products end-to-end — from FastAPI/PostgreSQL backends to R
 
 ## 🚀 Currently Building
 <!--START_SECTION:building-->
+- **[Gems_Ore_Project](https://github.com/CodewithSegNet/Gems_Ore_Project)** — Shop extraordinary jewelry crafted for life's most precious moments
 - **[Star-Wars-React-App](https://github.com/CodewithSegNet/Star-Wars-React-App)** — A Star Wars API project that allows you to access information about the starwars universe
 - **[ade-homes](https://github.com/CodewithSegNet/ade-homes)** — Real estate agency, property management, facility management and property development.
 - **[gems_be](https://github.com/CodewithSegNet/gems_be)** — A backend service for Gemsore
-- **[Gems_Ore_Project](https://github.com/CodewithSegNet/Gems_Ore_Project)** — Shop extraordinary jewelry crafted for life's most precious moments
 <!--END_SECTION:building-->
 
 ---
