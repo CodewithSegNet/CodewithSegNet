@@ -46,8 +46,8 @@ I build full-stack products end-to-end — from FastAPI/PostgreSQL backends to R
 
 ## 📅 Recent Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned issue [#118](https://github.com/Poietes-ng/rezzidentEcosystem/issues/118) in [Poietes-ng/rezzidentEcosystem](https://github.com/Poietes-ng/rezzidentEcosystem)
-2. ❗ Opened issue [#118](https://github.com/Poietes-ng/rezzidentEcosystem/issues/118) in [Poietes-ng/rezzidentEcosystem](https://github.com/Poietes-ng/rezzidentEcosystem)
+1. ❗ Opened issue [#120](https://github.com/Poietes-ng/rezzidentEcosystem/issues/120) in [Poietes-ng/rezzidentEcosystem](https://github.com/Poietes-ng/rezzidentEcosystem)
+2. ℹ️ Assigned issue [#118](https://github.com/Poietes-ng/rezzidentEcosystem/issues/118) in [Poietes-ng/rezzidentEcosystem](https://github.com/Poietes-ng/rezzidentEcosystem)
 <!--END_SECTION:activity-->
 
 ---
